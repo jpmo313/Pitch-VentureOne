@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Venture One × Estud-IA — Metodología y Flujo de Datos</title>
+  <title>Venture One × Estud-IA — Pitch Final de Análisis de Datos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -53,7 +54,7 @@
     }
     .progress-fill {
       height: 100%;
-      width: 12.5%;
+      width: 11.11%;
       background: linear-gradient(90deg, var(--color-accent), var(--color-cream));
       transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -76,7 +77,7 @@
       gap: 10px;
       padding: 6px 14px 6px 8px;
       border-radius: 999px;
-      background: rgba(10, 22, 40, 0.8);
+      background: rgba(10, 22, 40, 0.82);
       backdrop-filter: blur(10px);
       border: 1px solid rgba(255, 255, 255, 0.1);
       color: var(--color-surface);
@@ -109,7 +110,7 @@
       padding: 7px 14px;
       border-radius: 999px;
       border: 1px solid rgba(127, 165, 152, 0.32);
-      background: rgba(10, 22, 40, 0.8);
+      background: rgba(10, 22, 40, 0.82);
       backdrop-filter: blur(10px);
       color: var(--color-surface);
       font-family: var(--font-body);
@@ -133,7 +134,7 @@
     .slide {
       position: absolute;
       inset: 0;
-      padding: 86px 64px 86px;
+      padding: 84px 60px 84px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -151,7 +152,7 @@
     }
     .slide-inner {
       width: 100%;
-      max-width: 1140px;
+      max-width: 1160px;
       margin: 0 auto;
     }
 
@@ -199,21 +200,13 @@
       letter-spacing: 0;
     }
     .hero-title { font-size: clamp(3.6rem, 8vw, 6.8rem); margin-top: 20px; }
-    .slide-title { font-size: clamp(2.6rem, 5vw, 4.2rem); margin-top: 12px; }
-    .subtitle {
-      margin-top: 16px;
-      font-size: 17px;
-      line-height: 1.6;
-      color: var(--color-muted);
-      max-width: 640px;
-    }
-    .theme-dark .subtitle { color: rgba(250, 250, 247, 0.76); }
+    .slide-title { font-size: clamp(2.5rem, 4.8vw, 4rem); margin-top: 10px; }
     .text-accent { color: var(--color-accent); }
     .text-accent-dark { color: var(--color-accent-dark); }
     .text-cream { color: var(--color-cream); }
     .mono { font-family: var(--font-mono); }
 
-    /* Badges & Folder Pills */
+    /* Pills & Flow */
     .folder-pill {
       display: inline-flex;
       align-items: center;
@@ -221,7 +214,7 @@
       padding: 6px 13px;
       border-radius: 999px;
       font-family: var(--font-mono);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       background: rgba(10, 22, 40, 0.06);
       border: 1px solid rgba(10, 22, 40, 0.12);
@@ -243,152 +236,117 @@
     .theme-dark .flow-arrow { color: var(--color-accent-soft); }
 
     /* Grids & Cards */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 38px;
-    }
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 32px;
-      align-items: center;
-      margin-top: 32px;
+      gap: 28px;
+      align-items: stretch;
+      margin-top: 28px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
     }
     .card {
       background: var(--color-white);
       border: 1px solid rgba(10, 22, 40, 0.08);
       border-radius: var(--radius);
-      padding: 28px 26px;
+      padding: 24px 24px;
       box-shadow: var(--shadow-soft);
     }
     .card-dark {
-      background: rgba(20, 37, 59, 0.72);
-      border: 1px solid rgba(184, 207, 198, 0.18);
+      background: rgba(20, 37, 59, 0.78);
+      border: 1px solid rgba(184, 207, 198, 0.2);
       border-radius: var(--radius);
-      padding: 28px 26px;
+      padding: 24px 24px;
+    }
+    .card-ink {
+      background: var(--color-ink);
+      color: var(--color-surface);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-card);
     }
     .step-num {
       font-family: var(--font-display);
-      font-size: 38px;
+      font-size: 34px;
       font-weight: 800;
       line-height: 1;
       color: var(--color-accent);
     }
-    .card h3, .card-dark h3 {
+    .card h3, .card-dark h3, .card-ink h3 {
       font-family: var(--font-display);
-      font-size: 27px;
+      font-size: 26px;
       font-weight: 700;
       text-transform: uppercase;
-      margin-top: 12px;
+      margin-top: 10px;
       line-height: 1.05;
     }
     .card p {
-      margin-top: 10px;
-      font-size: 15px;
+      margin-top: 8px;
+      font-size: 14.5px;
       line-height: 1.55;
       color: var(--color-muted);
     }
-    .card-dark p {
-      margin-top: 10px;
-      font-size: 15px;
+    .card-dark p, .card-ink p {
+      margin-top: 8px;
+      font-size: 14.5px;
       line-height: 1.55;
-      color: rgba(250, 250, 247, 0.76);
+      color: rgba(250, 250, 247, 0.78);
     }
 
-    /* Interactive Folder Pipeline (Slide 3) */
-    .folder-grid {
-      display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 30px;
+    /* Editorial List */
+    .editorial-item {
+      border-top: 1px solid rgba(10, 22, 40, 0.12);
+      padding: 15px 0;
     }
-    .folder-node {
-      background: var(--color-white);
-      border: 1.5px solid rgba(10, 22, 40, 0.1);
-      border-radius: var(--radius);
-      padding: 18px 14px;
-      text-align: left;
-      cursor: pointer;
-      transition: all 0.24s ease;
-      position: relative;
-    }
-    .folder-node:hover {
-      border-color: var(--color-accent-dark);
-      transform: translateY(-3px);
-    }
-    .folder-node.active {
-      background: var(--color-ink);
-      color: var(--color-surface);
-      border-color: var(--color-ink);
-      box-shadow: var(--shadow-card);
-      transform: translateY(-4px);
-    }
-    .folder-order {
-      font-family: var(--font-mono);
+    .editorial-item:first-child { border-top: none; padding-top: 0; }
+    .editorial-item h4 {
       font-size: 11px;
       font-weight: 700;
-      color: var(--color-accent-dark);
-    }
-    .folder-node.active .folder-order { color: var(--color-cream); }
-    .folder-name {
-      font-family: var(--font-mono);
-      font-size: 13.5px;
-      font-weight: 700;
-      margin-top: 8px;
-      word-break: break-word;
-    }
-    .folder-tag {
-      font-size: 12px;
-      color: var(--color-muted);
-      margin-top: 6px;
-      line-height: 1.35;
-    }
-    .folder-node.active .folder-tag { color: rgba(250, 250, 247, 0.74); }
-
-    .folder-spotlight {
-      margin-top: 22px;
-      background: var(--color-white);
-      border-radius: var(--radius);
-      border: 1px solid rgba(10, 22, 40, 0.08);
-      padding: 28px 32px;
-      box-shadow: var(--shadow-soft);
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    .play-btn {
-      padding: 9px 18px;
-      border-radius: 999px;
-      border: none;
-      background: var(--color-ink);
-      color: var(--color-cream);
-      font-family: var(--font-body);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.2s ease;
+      color: var(--color-ink);
+      margin-bottom: 5px;
     }
-    .play-btn:hover { background: var(--color-accent-dark); color: var(--color-white); }
+    .editorial-item p {
+      font-size: 14px;
+      line-height: 1.52;
+      color: var(--color-muted);
+    }
 
-    /* Interactive Clean Transform Switcher (Slide 5) */
+    /* Deployment Diagram Box (Slide 3) */
+    .deploy-box {
+      margin-top: 24px;
+      background: rgba(14, 28, 48, 0.9);
+      border: 1px solid rgba(184, 207, 198, 0.22);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .deploy-svg { width: 100%; height: auto; display: block; }
+
+    /* Interactive Tabs */
     .pill-tabs {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 28px;
+      gap: 9px;
+      margin-top: 24px;
     }
     .pill-tab {
-      padding: 10px 18px;
+      padding: 9px 16px;
       border-radius: 999px;
       border: 1px solid rgba(10, 22, 40, 0.14);
       background: var(--color-white);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--color-ink);
       cursor: pointer;
@@ -401,8 +359,9 @@
       border-color: var(--color-ink);
     }
 
+    /* Transform Stage (Slide 5) */
     .transform-stage {
-      margin-top: 22px;
+      margin-top: 20px;
       display: grid;
       grid-template-columns: 1fr auto 1fr;
       gap: 20px;
@@ -410,14 +369,14 @@
     }
     .stage-box {
       border-radius: var(--radius);
-      padding: 28px;
+      padding: 26px;
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
     .stage-before {
       background: var(--color-white);
-      border: 1px dashed rgba(10, 22, 40, 0.22);
+      border: 1px dashed rgba(10, 22, 40, 0.24);
     }
     .stage-after {
       background: var(--color-ink);
@@ -433,15 +392,110 @@
       font-weight: 700;
     }
 
-    /* Conceptual Spatial Diagram (Slide 6) */
-    .geo-visual {
-      background: rgba(20, 37, 59, 0.65);
-      border: 1px solid rgba(184, 207, 198, 0.2);
+    /* Bitácora Grid (Slide 6) */
+    .bitacora-stage {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .bit-card {
+      background: var(--color-white);
+      border: 1px solid rgba(10, 22, 40, 0.08);
       border-radius: var(--radius);
-      padding: 24px;
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+    }
+    .bit-card.evidence {
+      background: var(--color-ink);
+      color: var(--color-surface);
+      border-color: var(--color-ink);
+    }
+    .bit-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-accent-dark);
+    }
+    .bit-card.evidence .bit-tag { color: var(--color-cream); }
+    .bit-card h4 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-top: 8px;
+      line-height: 1.05;
+    }
+    .bit-card p {
+      margin-top: 8px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--color-muted);
+    }
+    .bit-card.evidence p { color: rgba(250, 250, 247, 0.8); }
+
+    /* Results Charts (Slides 7 & 8) */
+    .chart-bar-wrap { margin-bottom: 18px; }
+    .chart-bar-wrap:last-child { margin-bottom: 0; }
+    .chart-bar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13.5px;
+      margin-bottom: 6px;
+    }
+    .chart-track {
+      height: 12px;
+      border-radius: 99px;
+      background: rgba(10, 22, 40, 0.08);
+      overflow: hidden;
+    }
+    .chart-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: var(--color-accent);
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .chart-fill.ink { background: var(--color-ink); }
+    .chart-fill.cream { background: #d4b956; }
+    .res-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(127, 165, 152, 0.22);
+      color: var(--color-accent-dark);
+    }
+    .donut-wrap {
       display: flex;
       align-items: center;
-      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .legend-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      flex: 1;
+      min-width: 170px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .legend-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 8px;
     }
 
     /* Bottom Dock */
@@ -498,7 +552,7 @@
       position: fixed;
       right: 24px;
       bottom: 78px;
-      width: 370px;
+      width: 380px;
       max-width: calc(100vw - 48px);
       background: rgba(10, 22, 40, 0.96);
       color: var(--color-surface);
@@ -523,8 +577,8 @@
     .notes-drawer p { font-size: 13.5px; line-height: 1.58; color: rgba(250, 250, 247, 0.88); }
 
     @media (max-width: 960px) {
-      .slide { padding: 78px 24px 86px; justify-content: flex-start; }
-      .grid-3, .grid-2, .folder-grid, .folder-spotlight, .transform-stage { grid-template-columns: 1fr; }
+      .slide { padding: 78px 22px 86px; justify-content: flex-start; }
+      .grid-2, .grid-3, .grid-4, .transform-stage, .bitacora-stage { grid-template-columns: 1fr; }
       .stage-mid { transform: rotate(90deg); padding: 4px 0; }
       .deck-header { left: 16px; right: 16px; }
     }
@@ -549,9 +603,9 @@
   <main class="deck">
 
     <!-- ==================== SLIDE 1: PORTADA ==================== -->
-    <section class="slide theme-dark active" data-title="Portada" data-note="Presentación breve y directa: en esta hackatón diseñamos una metodología ordenada de ingeniería de datos para Venture One. Hoy les vamos a mostrar el paso a paso que seguimos y cómo nuestra estructura de carpetas transforma datos desordenados en análisis confiables.">
+    <section class="slide theme-dark active" data-title="Portada" data-note="Mensaje central desde el inicio: Venture One necesita evaluar activos urbanos con velocidad y precisión. Hoy presentamos una solución reproducible de ingeniería de datos —validada en bitácora y con resultados medibles— que convierte datos dispersos en decisiones de inversión.">
       <div class="slide-inner">
-        <span class="eyebrow">Hackatón Estud-IA · Proyecto Venture One</span>
+        <span class="eyebrow">Hackatón Estud-IA · Reto Venture One</span>
         <h1 class="heading-display hero-title">
           <span style="display:block;">DEL DATO CRUDO</span>
           <span class="serif-italic text-accent" style="display:block; font-size:1.06em;">a la decisión</span>
@@ -559,100 +613,234 @@
         </h1>
 
         <div class="folder-flow-bar" style="margin-top:34px;">
-          <span class="folder-pill">1. Ingesta</span>
+          <span class="folder-pill">1. Reto y Solución</span>
           <span class="flow-arrow">→</span>
-          <span class="folder-pill">2. Limpieza</span>
+          <span class="folder-pill">2. Despliegue Técnico</span>
           <span class="flow-arrow">→</span>
-          <span class="folder-pill">3. Enriquecimiento</span>
+          <span class="folder-pill">3. Bitácora de Pruebas</span>
           <span class="flow-arrow">→</span>
-          <span class="folder-pill">4. Consolidación</span>
+          <span class="folder-pill">4. Resultados</span>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 2: EL RETO ==================== -->
-    <section class="slide theme-light" data-title="El Reto" data-note="Antes de tocar código, entendimos el problema de negocio: la información inmobiliaria llega dispersa, con formatos distintos y duplicados. Hacerlo a mano genera errores. Por eso diseñamos un proceso estándar y repetible.">
+    <!-- ==================== SLIDE 2: RETO Y SOLUCIÓN ÚNICA ==================== -->
+    <section class="slide theme-light" data-title="Reto y Solución" data-note="Ataca directo los criterios de Pitch y Solución (5/5): explica en 20 segundos el problema (datos dispersos y proceso manual lento) y presenta nuestra solución diferenciada: un motor analítico reproducible que une limpieza automática, cruce espacial urbano y comparables por estado en un solo flujo.">
       <div class="slide-inner">
-        <span class="eyebrow">01 · Punto de Partida</span>
+        <span class="eyebrow">01 · El Reto y Nuestra Propuesta</span>
         <h2 class="heading-display slide-title">
-          Por qué necesitamos un <span class="serif-italic text-accent-dark">proceso ordenado</span>.
+          Una solución <span class="serif-italic text-accent-dark">única y reproducible</span> para decidir mejor.
         </h2>
 
-        <div class="grid-3">
+        <div class="grid-2">
+          <div class="card">
+            <span style="font-size:10.5px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--color-muted);">El Problema de Negocio</span>
+            <div style="margin-top:14px;">
+              <div class="editorial-item">
+                <h4>Datos dispersos e inconsistentes</h4>
+                <p>Anuncios provenientes de múltiples canales con formatos distintos, campos vacíos y duplicados.</p>
+              </div>
+              <div class="editorial-item">
+                <h4>Cuello de botella manual</h4>
+                <p>Evaluar oportunidades manualmente limita la capacidad del equipo y genera criterios desiguales.</p>
+              </div>
+              <div class="editorial-item">
+                <h4>Falta de contexto urbano</h4>
+                <p>El precio aislado no basta sin cruzar cercanía a transporte masivo y equipamientos de ciudad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-ink">
+            <span style="font-size:10.5px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--color-cream);">Nuestra Solución Diferenciada</span>
+            <h3 style="font-size:32px; margin-top:10px; color:var(--color-surface);">Pipeline Analítico Venture One</h3>
+            <p>Un flujo automatizado de principio a fin que convierte archivos crudos en inteligencia accionable para inversión inmobiliaria.</p>
+
+            <div style="margin-top:20px; display:flex; flex-direction:column; gap:12px;">
+              <div style="padding:12px 14px; border-radius:6px; background:rgba(255,255,255,0.06); border-left:3px solid var(--color-accent);">
+                <strong style="color:var(--color-cream); font-size:13px;">1. Preparación auditable:</strong>
+                <span style="font-size:13px; color:rgba(250,250,247,0.82);"> separa datos crudos intactos del código modular y las salidas.</span>
+              </div>
+              <div style="padding:12px 14px; border-radius:6px; background:rgba(255,255,255,0.06); border-left:3px solid var(--color-accent);">
+                <strong style="color:var(--color-cream); font-size:13px;">2. Inteligencia espacial integrada:</strong>
+                <span style="font-size:13px; color:rgba(250,250,247,0.82);"> cruza cada inmueble contra movilidad y servicios urbanos.</span>
+              </div>
+              <div style="padding:12px 14px; border-radius:6px; background:rgba(255,255,255,0.06); border-left:3px solid var(--color-cream);">
+                <strong style="color:var(--color-cream); font-size:13px;">3. Decisión en segundos:</strong>
+                <span style="font-size:13px; color:rgba(250,250,247,0.82);"> entrega comparables limpios por $/m² y fichas listas para Dirección.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: DIAGRAMA DE DESPLIEGUE TÉCNICO ==================== -->
+    <section class="slide theme-dark" data-title="Diagrama de Despliegue" data-note="Diagrama UML de despliegue oficial del Proyecto Venture One: muestra los 4 nodos y sus protocolos de cruce. El código y los notebooks viven en GitHub y se clonan en Google Colab vía Git Clone/Pull; Colab se conecta bidireccionalmente al almacenamiento en Google Drive (data/raw, data/processed y outputs) mediante Google Drive Mount / API; y finalmente Dirección General y el Equipo de Inversión consumen las fichas y reportes vía HTTPS / JSON.">
+      <div class="slide-inner">
+        <span class="eyebrow">02 · Arquitectura Técnica · Diagrama UML de Despliegue</span>
+        <h2 class="heading-display slide-title">
+          Diagrama de <span class="serif-italic text-cream">despliegue</span> — Proyecto Venture One.
+        </h2>
+
+        <div class="deploy-box" style="padding:18px 22px;">
+          <svg class="deploy-svg" viewBox="0 0 1040 430" role="img" aria-label="Diagrama de Despliegue UML - Proyecto Venture One">
+            <defs>
+              <marker id="arrowCream" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#f3e29a" />
+              </marker>
+              <marker id="arrowSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#7fa598" />
+              </marker>
+            </defs>
+
+            <!-- ==================== NODO 1 (TOP-LEFT): REPOSITORIO GITHUB ==================== -->
+            <g>
+              <!-- 3D Top & Right Faces -->
+              <polygon points="30,28 50,12 410,12 390,28" fill="#1b324e" stroke="#7fa598" stroke-width="1.5"/>
+              <polygon points="390,28 410,12 410,180 390,196" fill="#102036" stroke="#7fa598" stroke-width="1.5"/>
+              <!-- Front Face -->
+              <rect x="30" y="28" width="360" height="168" fill="#14253b" stroke="#7fa598" stroke-width="1.8"/>
+              <text x="210" y="50" text-anchor="middle" fill="#b8cfc6" font-family="ui-monospace, monospace" font-size="11.5">«repository»</text>
+              <text x="210" y="70" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">Nodo: Repositorio GitHub</text>
+              <!-- Artifacts -->
+              <rect x="64" y="84" width="292" height="28" rx="5" fill="#0a1628" stroke="rgba(184,207,198,0.45)"/>
+              <text x="210" y="102" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">src/ (.py)</text>
+
+              <rect x="64" y="120" width="292" height="28" rx="5" fill="#0a1628" stroke="rgba(184,207,198,0.45)"/>
+              <text x="210" y="138" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">docs/ (.md)</text>
+
+              <rect x="64" y="156" width="292" height="28" rx="5" fill="#0a1628" stroke="rgba(184,207,198,0.45)"/>
+              <text x="210" y="174" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">notebooks/ (.ipynb)</text>
+            </g>
+
+            <!-- ==================== NODO 2 (TOP-RIGHT): GOOGLE COLAB ==================== -->
+            <g>
+              <polygon points="620,28 640,12 1000,12 980,28" fill="#203b59" stroke="#f3e29a" stroke-width="1.5"/>
+              <polygon points="980,28 1000,12 1000,180 980,196" fill="#102036" stroke="#f3e29a" stroke-width="1.5"/>
+              <rect x="620" y="28" width="360" height="168" fill="#14253b" stroke="#f3e29a" stroke-width="1.8"/>
+              <text x="800" y="51" text-anchor="middle" fill="#f3e29a" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">Nodo: Entorno de Ejecución</text>
+              <text x="800" y="70" text-anchor="middle" fill="#b8cfc6" font-family="Inter, sans-serif" font-size="13" font-weight="600">(Google Colab · Python)</text>
+              <!-- Artifacts -->
+              <rect x="654" y="84" width="292" height="28" rx="5" fill="#1c4a72" stroke="rgba(243,226,154,0.45)"/>
+              <text x="800" y="102" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">limpieza.py</text>
+
+              <rect x="654" y="120" width="292" height="28" rx="5" fill="#1c4a72" stroke="rgba(243,226,154,0.45)"/>
+              <text x="800" y="138" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">geoprocesamiento.py</text>
+
+              <rect x="654" y="156" width="292" height="28" rx="5" fill="#1c4a72" stroke="rgba(243,226,154,0.45)"/>
+              <text x="800" y="174" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">consolidacion.py</text>
+            </g>
+
+            <!-- ==================== NODO 3 (BOTTOM-LEFT): GOOGLE DRIVE ==================== -->
+            <g>
+              <polygon points="30,252 50,236 410,236 390,252" fill="#1b324e" stroke="#7fa598" stroke-width="1.5"/>
+              <polygon points="390,252 410,236 410,404 390,420" fill="#102036" stroke="#7fa598" stroke-width="1.5"/>
+              <rect x="30" y="252" width="360" height="168" fill="#14253b" stroke="#7fa598" stroke-width="1.8"/>
+              <text x="210" y="275" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">Nodo: Almacenamiento</text>
+              <text x="210" y="294" text-anchor="middle" fill="#b8cfc6" font-family="Inter, sans-serif" font-size="13" font-weight="600">(Google Drive)</text>
+              <!-- Artifacts -->
+              <rect x="64" y="308" width="292" height="28" rx="5" fill="#0a1628" stroke="rgba(184,207,198,0.45)"/>
+              <text x="210" y="326" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">data/raw/ (CSV, GeoJSON)</text>
+
+              <rect x="64" y="344" width="292" height="28" rx="5" fill="#0a1628" stroke="rgba(184,207,198,0.45)"/>
+              <text x="210" y="362" text-anchor="middle" fill="#fafaf7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">data/processed/ (CSV)</text>
+
+              <rect x="64" y="380" width="292" height="28" rx="5" fill="#0a1628" stroke="#f3e29a"/>
+              <text x="210" y="398" text-anchor="middle" fill="#f3e29a" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">outputs/ (Fichas JSON)</text>
+            </g>
+
+            <!-- ==================== NODO 4 (BOTTOM-RIGHT): DIRECCIÓN GENERAL ==================== -->
+            <g>
+              <polygon points="620,272 640,256 1000,256 980,272" fill="#203b59" stroke="#f3e29a" stroke-width="1.5"/>
+              <polygon points="980,272 1000,256 1000,394 980,410" fill="#102036" stroke="#f3e29a" stroke-width="1.5"/>
+              <rect x="620" y="272" width="360" height="138" fill="#14253b" stroke="#f3e29a" stroke-width="1.8"/>
+              <text x="800" y="296" text-anchor="middle" fill="#f3e29a" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">Nodo: Dirección General /</text>
+              <text x="800" y="315" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="14" font-weight="700">Equipo de Inversión</text>
+              <!-- Artifacts -->
+              <rect x="654" y="330" width="292" height="28" rx="5" fill="#0a1628" stroke="#7fa598"/>
+              <text x="800" y="348" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Visualización de Fichas</text>
+
+              <rect x="654" y="368" width="292" height="28" rx="5" fill="#0a1628" stroke="#7fa598"/>
+              <text x="800" y="386" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Consumo de Reportes (JSON)</text>
+            </g>
+
+            <!-- ==================== FLECHAS Y PROTOCOLOS ==================== -->
+            <!-- 1. GitHub -> Google Colab (Git Clone/Pull) -->
+            <line x1="410" y1="112" x2="616" y2="112" stroke="#f3e29a" stroke-width="2.2" marker-end="url(#arrowCream)"/>
+            <rect x="444" y="70" width="142" height="36" rx="4" fill="#0a1628" fill-opacity="0.85"/>
+            <text x="515" y="85" text-anchor="middle" fill="#b8cfc6" font-family="ui-monospace, monospace" font-size="11">«protocolo»</text>
+            <text x="515" y="102" text-anchor="middle" fill="#f3e29a" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Git Clone / Pull</text>
+
+            <!-- 2. Google Drive <-> Google Colab (Bidirectional Dashed) -->
+            <line x1="414" y1="242" x2="616" y2="194" stroke="#7fa598" stroke-width="2.2" stroke-dasharray="7 5" marker-start="url(#arrowSage)" marker-end="url(#arrowSage)"/>
+            <rect x="424" y="196" width="182" height="40" rx="5" fill="#0a1628" stroke="rgba(127,165,152,0.4)"/>
+            <text x="515" y="212" text-anchor="middle" fill="#b8cfc6" font-family="ui-monospace, monospace" font-size="11">«protocolo»</text>
+            <text x="515" y="229" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="12" font-weight="700">Google Drive Mount / API</text>
+
+            <!-- 3. Google Drive -> Dirección General (HTTPS / JSON) -->
+            <line x1="410" y1="346" x2="616" y2="346" stroke="#f3e29a" stroke-width="2.2" marker-end="url(#arrowCream)"/>
+            <rect x="444" y="304" width="142" height="36" rx="4" fill="#0a1628" fill-opacity="0.85"/>
+            <text x="515" y="319" text-anchor="middle" fill="#b8cfc6" font-family="ui-monospace, monospace" font-size="11">«protocolo»</text>
+            <text x="515" y="336" text-anchor="middle" fill="#f3e29a" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">HTTPS / JSON</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: FLUJO DE PROCESAMIENTO Y CARPETAS ==================== -->
+    <section class="slide theme-alt" data-title="Flujo y Carpetas" data-note="Resume con claridad cómo nuestra estructura de carpetas respalda las 4 etapas del procesamiento: nada se mezcla, los archivos crudos son intocables y cada carpeta entrega un resultado verificado a la siguiente.">
+      <div class="slide-inner">
+        <span class="eyebrow">03 · Flujo de Procesamiento</span>
+        <h2 class="heading-display slide-title">
+          Cómo viaja la información en <span class="serif-italic text-accent-dark">4 etapas</span>.
+        </h2>
+
+        <div class="grid-4">
           <div class="card">
             <div class="step-num">01</div>
-            <h3>Información Dispersa</h3>
-            <p>Los anuncios y capas urbanas provienen de distintas fuentes, con formatos incompatibles, vacíos y registros repetidos.</p>
+            <h3>Ingesta</h3>
+            <p>Resguardo inmutable de CSV y GeoJSON junto con el diccionario de datos.</p>
+            <div style="margin-top:14px;"><span class="folder-pill">data/raw/ + docs/</span></div>
           </div>
+
           <div class="card">
             <div class="step-num">02</div>
-            <h3>Proceso Manual Lento</h3>
-            <p>Analizar cada oportunidad manualmente toma demasiado tiempo y produce criterios distintos entre analistas.</p>
+            <h3>Limpieza</h3>
+            <p>Estandarización de textos, nulos, duplicados y cálculo de $/m².</p>
+            <div style="margin-top:14px;"><span class="folder-pill">src/ + notebooks/</span></div>
           </div>
+
+          <div class="card">
+            <div class="step-num">03</div>
+            <h3>Cruce Espacial</h3>
+            <p>Integración de coordenadas con transporte masivo y equipamientos.</p>
+            <div style="margin-top:14px;"><span class="folder-pill">data/processed/</span></div>
+          </div>
+
           <div class="card" style="background:var(--color-ink); color:var(--color-surface);">
-            <div class="step-num" style="color:var(--color-cream);">03</div>
-            <h3>Nuestra Solución</h3>
-            <p style="color:rgba(250,250,247,0.78);">Un flujo paso a paso respaldado por una arquitectura de carpetas clara que automatiza la preparación y el análisis.</p>
+            <div class="step-num" style="color:var(--color-cream);">04</div>
+            <h3 style="color:var(--color-surface);">Consolidación</h3>
+            <p style="color:rgba(250,250,247,0.78);">Control de calidad final y exportación de fichas de inversión.</p>
+            <div style="margin-top:14px;"><span class="folder-pill" style="background:rgba(243,226,154,0.16); color:var(--color-cream); border-color:rgba(243,226,154,0.35);">outputs/</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 3: PASO 1 INGESTA Y DIAGNÓSTICO ==================== -->
-    <section class="slide theme-alt" data-title="Paso 1: Ingesta y Diagnóstico" data-note="En el Paso 1 nunca modificamos los archivos originales. Todo llega a data/raw como una caja fuerte, revisamos el diccionario de datos en docs/ y hacemos un diagnóstico para saber exactamente qué viene mal antes de empezar a limpiar.">
+    <!-- ==================== SLIDE 5: TRANSFORMACIÓN DE DATOS (INTERACTIVA) ==================== -->
+    <section class="slide theme-light" data-title="Limpieza y Transformación" data-note="Muestra en vivo con las 4 pestañas cómo nuestro motor convierte anomalías reales en datos limpios y comparables dentro de data/processed/.">
       <div class="slide-inner">
-        <span class="eyebrow">02 · Paso 1 del Proceso</span>
+        <span class="eyebrow">04 · Transformación de Datos</span>
         <h2 class="heading-display slide-title">
-          Ingesta y <span class="serif-italic text-accent-dark">diagnóstico</span> inicial.
+          Del caos crudo a <span class="serif-italic text-accent-dark">datos confiables</span>.
         </h2>
-        <div class="folder-flow-bar">
-          <span class="folder-pill">📂 data/raw/</span>
-          <span class="flow-arrow">+</span>
-          <span class="folder-pill">📂 docs/</span>
-          <span class="flow-arrow">→</span>
-          <span class="folder-pill">📂 notebooks/</span>
-        </div>
-
-        <div class="grid-3">
-          <div class="card">
-            <div class="step-num">A</div>
-            <h3>Resguardo Original</h3>
-            <p>Almacenamos los archivos CSV y las capas geográficas exactamente como los entrega la empresa, sin alterarlos jamás.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">B</div>
-            <h3>Lectura del Diccionario</h3>
-            <p>Definimos qué significa cada columna, qué tipo de dato debe tener y qué reglas de negocio aplican.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">C</div>
-            <h3>Radiografía Previa</h3>
-            <p>Detectamos campos vacíos, errores de formato y posibles duplicados para diseñar la limpieza con precisión.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 4: PASO 2 LIMPIEZA Y ESTANDARIZACIÓN ==================== -->
-    <section class="slide theme-light" data-title="Paso 2: Limpieza" data-note="En el Paso 2 transformamos los datos. Haz clic en cada pestaña (Textos, Valores Faltantes, Duplicados, Métrica Base) para mostrar de forma muy sencilla qué entra crudo y cómo sale estandarizado hacia data/processed.">
-      <div class="slide-inner">
-        <span class="eyebrow">03 · Paso 2 del Proceso</span>
-        <h2 class="heading-display slide-title">
-          Limpieza y <span class="serif-italic text-accent-dark">estandarización</span>.
-        </h2>
-        <div class="folder-flow-bar">
-          <span class="folder-pill">📂 data/raw/</span>
-          <span class="flow-arrow">→</span>
-          <span class="folder-pill">📂 src/ + notebooks/</span>
-          <span class="flow-arrow">→</span>
-          <span class="folder-pill">📂 data/processed/</span>
-        </div>
 
         <div class="pill-tabs" id="cleanTabs">
           <button class="pill-tab active" data-t="texto">1. Textos y Categorías</button>
           <button class="pill-tab" data-t="nulos">2. Valores Faltantes</button>
           <button class="pill-tab" data-t="dups">3. Deduplicación</button>
-          <button class="pill-tab" data-t="metrica">4. Métrica Comparable</button>
+          <button class="pill-tab" data-t="metrica">4. Métrica $/m²</button>
         </div>
 
         <div class="transform-stage" id="transformStage">
@@ -661,130 +849,172 @@
       </div>
     </section>
 
-    <!-- ==================== SLIDE 6: PASO 3 ENRIQUECIMIENTO GEOGRÁFICO ==================== -->
-    <section class="slide theme-dark" data-title="Paso 3: Enriquecimiento Geográfico" data-note="En el Paso 3 le damos contexto urbano a cada inmueble. No basta con el precio: cruzamos sus coordenadas con capas geográficas abiertas para medir cercanía al transporte masivo, equipamientos del entorno y norma urbanística.">
+    <!-- ==================== SLIDE 6: BITÁCORA DE PRUEBAS, HALLAZGOS Y AJUSTES ==================== -->
+    <section class="slide theme-alt" data-title="Bitácora de Resolución" data-note="Criterio clave de la rúbrica (Proceso de Resolución 5/5): haz clic en cada iteración para demostrar que no improvisamos, sino que cada prueba nos dio un hallazgo, generó un ajuste técnico concreto y dejó evidencia verificable en el repositorio.">
       <div class="slide-inner">
-        <span class="eyebrow">04 · Paso 3 del Proceso</span>
+        <span class="eyebrow">05 · Proceso de Resolución · Bitácora del Equipo</span>
         <h2 class="heading-display slide-title">
-          Enriquecimiento <span class="serif-italic text-cream">geográfico</span>.
+          Pruebas, hallazgos y <span class="serif-italic text-accent-dark">ajustes con evidencia</span>.
         </h2>
-        <div class="folder-flow-bar">
-          <span class="folder-pill">📂 data/raw/ (GeoJSON)</span>
-          <span class="flow-arrow">+</span>
-          <span class="folder-pill">📂 notebooks/</span>
-          <span class="flow-arrow">→</span>
-          <span class="folder-pill">📂 data/processed/</span>
+
+        <div class="pill-tabs" id="bitacoraTabs">
+          <button class="pill-tab active" data-b="iter1">Iteración 1 · Limpieza e IDs</button>
+          <button class="pill-tab" data-b="iter2">Iteración 2 · Cruce Geoespacial</button>
+          <button class="pill-tab" data-b="iter3">Iteración 3 · Auditoría de Calidad</button>
+        </div>
+
+        <div class="bitacora-stage" id="bitacoraStage">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: RESULTADOS 1 - MERCADO Y ARBITRAJE ==================== -->
+    <section class="slide theme-light" data-title="Resultados: Mercado" data-note="Presenta el valor de negocio de la solución: con los datos ya limpios identificamos con precisión la brecha de valorización entre inmuebles por remodelar y remodelados en cada zona objetivo de Venture One.">
+      <div class="slide-inner">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px;">
+          <div>
+            <span class="eyebrow">06 · Resultados de Mercado</span>
+            <h2 class="heading-display slide-title">
+              Valor por m² y <span class="serif-italic text-accent-dark">arbitraje</span> por zona.
+            </h2>
+          </div>
+          <div class="pill-tabs" id="resultChartTabs" style="margin-top:0;">
+            <button class="pill-tab active" data-rmode="spread">Brecha Remodelación</button>
+            <button class="pill-tab" data-rmode="zone">Promedio por Zona</button>
+          </div>
         </div>
 
         <div class="grid-2">
-          <div style="display:flex; flex-direction:column; gap:16px;">
-            <div class="card-dark">
-              <h3 style="margin-top:0; color:var(--color-cream);">Coordenadas Exactas</h3>
-              <p>Ubicamos cada inmueble objetivo en el mapa mediante su latitud y longitud para habilitar cruces espaciales.</p>
-            </div>
-            <div class="card-dark">
-              <h3 style="margin-top:0; color:var(--color-cream);">Cruce Espacial (Spatial Join)</h3>
-              <p>Conectamos el punto del inmueble con capas abiertas de movilidad (Metro, Tranvía), equipamientos urbanos y norma POT.</p>
-            </div>
-            <div class="card-dark">
-              <h3 style="margin-top:0; color:var(--color-cream);">Entorno Cuantificado</h3>
-              <p>Calculamos distancias al transporte más cercano y densidad de servicios alrededor para enriquecer el análisis.</p>
-            </div>
+          <div class="card" id="resultMarketChart" style="display:flex; flex-direction:column; justify-content:center;">
+            <!-- Populated by JS -->
           </div>
 
-          <div class="geo-visual">
-            <svg viewBox="0 0 380 320" width="100%" height="310" aria-label="Diagrama de cruce espacial">
-              <!-- Radio de influencia -->
-              <circle cx="190" cy="160" r="115" fill="rgba(127,165,152,0.08)" stroke="rgba(127,165,152,0.4)" stroke-dasharray="5 5"/>
-              <circle cx="190" cy="160" r="68" fill="rgba(243,226,154,0.07)" stroke="rgba(243,226,154,0.35)"/>
-              <!-- Líneas de conexión -->
-              <line x1="190" y1="160" x2="80" y2="75" stroke="#7fa598" stroke-width="2"/>
-              <line x1="190" y1="160" x2="305" y2="85" stroke="#7fa598" stroke-width="2"/>
-              <line x1="190" y1="160" x2="190" y2="275" stroke="#7fa598" stroke-width="2"/>
-              <!-- Nodos externos -->
-              <rect x="20" y="45" width="120" height="44" rx="6" fill="#14253b" stroke="#7fa598"/>
-              <text x="80" y="72" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="12" font-weight="600">Transporte</text>
+          <div style="display:flex; flex-direction:column; gap:18px; justify-content:center;">
+            <div class="card-ink">
+              <span style="font-size:10.5px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--color-cream);">Hallazgo Principal</span>
+              <h3 style="color:var(--color-surface); margin-top:10px;">Ditaires / Itagüí lidera el margen relativo</h3>
+              <p>Comprar sin remodelar y renovar captura una brecha de +25.3% frente al valor remodelado, mientras Castellana/Laureles marca el techo más alto por m².</p>
+            </div>
 
-              <rect x="242" y="55" width="125" height="44" rx="6" fill="#14253b" stroke="#7fa598"/>
-              <text x="304" y="82" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="12" font-weight="600">Equipamientos</text>
-
-              <rect x="122" y="256" width="136" height="44" rx="6" fill="#14253b" stroke="#7fa598"/>
-              <text x="190" y="283" text-anchor="middle" fill="#fafaf7" font-family="Inter, sans-serif" font-size="12" font-weight="600">Norma POT</text>
-
-              <!-- Nodo central -->
-              <circle cx="190" cy="160" r="34" fill="#f3e29a"/>
-              <text x="190" y="156" text-anchor="middle" fill="#0a1628" font-family="Barlow Condensed, sans-serif" font-size="16" font-weight="800">INMUEBLE</text>
-              <text x="190" y="172" text-anchor="middle" fill="#0a1628" font-family="Inter, sans-serif" font-size="10" font-weight="600">lat / lon</text>
-            </svg>
+            <div class="card">
+              <span style="font-size:10.5px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--color-accent-dark);">Volumen y Acceso</span>
+              <h3 style="margin-top:8px;">Buenos Aires / El Salvador concentra la oferta</h3>
+              <p>Ofrece los tickets de entrada más accesibles y la mayor base de comparables limpios para sustentar ofertas.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 7: PASO 4 CONSOLIDACIÓN Y VALIDACIÓN ==================== -->
-    <section class="slide theme-light" data-title="Paso 4: Consolidación y Salida" data-note="En el último paso verificamos que el dataset limpio cumpla todas las reglas de calidad, buscamos comparables similares en la misma zona y exportamos el resultado final a outputs/ listo para la toma de decisiones.">
+    <!-- ==================== SLIDE 8: RESULTADOS 2 - COBERTURA Y ENTORNO ==================== -->
+    <section class="slide theme-alt" data-title="Resultados: Entorno" data-note="Complementa los resultados financieros con la dimensión territorial: mostramos la cobertura de la muestra limpia (gráfico circular) y cómo cada zona se posiciona frente a transporte masivo y servicios urbanos.">
       <div class="slide-inner">
-        <span class="eyebrow">05 · Paso 4 del Proceso</span>
+        <span class="eyebrow">07 · Resultados del Cruce Espacial</span>
         <h2 class="heading-display slide-title">
-          Validación y <span class="serif-italic text-accent-dark">consolidación</span> final.
+          Cobertura y <span class="serif-italic text-accent-dark">entorno urbano</span>.
         </h2>
-        <div class="folder-flow-bar">
-          <span class="folder-pill">📂 data/processed/</span>
-          <span class="flow-arrow">→</span>
-          <span class="folder-pill">Verificación de Calidad</span>
-          <span class="flow-arrow">→</span>
-          <span class="folder-pill">📂 outputs/</span>
-        </div>
 
-        <div class="grid-3">
+        <div class="grid-2">
           <div class="card">
-            <div class="step-num">01</div>
-            <h3>Control de Calidad</h3>
-            <p>Ejecutamos un notebook de verificación que confirma ausencia de duplicados, identificadores completos y métricas consistentes.</p>
+            <div style="font-size:11.5px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-muted); margin-bottom:18px;">
+              Distribución de Anuncios Limpios por Zona
+            </div>
+            <div class="donut-wrap">
+              <svg viewBox="0 0 180 180" width="168" height="168" aria-label="Gráfico circular por zona">
+                <circle cx="90" cy="90" r="64" fill="none" stroke="#edece6" stroke-width="24"/>
+                <circle cx="90" cy="90" r="64" fill="none" stroke="#0a1628" stroke-width="24"
+                  stroke-dasharray="281.5 402.12" stroke-dashoffset="0" transform="rotate(-90 90 90)"/>
+                <circle cx="90" cy="90" r="64" fill="none" stroke="#7fa598" stroke-width="24"
+                  stroke-dasharray="64.3 402.12" stroke-dashoffset="-281.5" transform="rotate(-90 90 90)"/>
+                <circle cx="90" cy="90" r="64" fill="none" stroke="#f3e29a" stroke-width="24"
+                  stroke-dasharray="56.3 402.12" stroke-dashoffset="-345.8" transform="rotate(-90 90 90)"/>
+                <text x="90" y="86" text-anchor="middle" fill="#0a1628" font-family="Barlow Condensed, sans-serif" font-size="26" font-weight="800">100%</text>
+                <text x="90" y="104" text-anchor="middle" fill="#6b7a8a" font-family="Inter, sans-serif" font-size="10" font-weight="600">VERIFICADO</text>
+              </svg>
+              <div class="legend-list">
+                <div class="legend-item">
+                  <span><span class="legend-dot" style="background:#0a1628;"></span>Buenos Aires / El Salvador</span>
+                  <strong class="mono">70%</strong>
+                </div>
+                <div class="legend-item">
+                  <span><span class="legend-dot" style="background:#7fa598;"></span>Ditaires / Itagüí</span>
+                  <strong class="mono">16%</strong>
+                </div>
+                <div class="legend-item">
+                  <span><span class="legend-dot" style="background:#f3e29a; border:1px solid #d4b956;"></span>Castellana / Laureles</span>
+                  <strong class="mono">14%</strong>
+                </div>
+              </div>
+            </div>
+            <p style="margin-top:18px; font-size:13.5px;">Dataset auditado con 0 duplicados exactos y métrica <span class="mono">$/m²</span> lista para decisión.</p>
           </div>
+
           <div class="card">
-            <div class="step-num">02</div>
-            <h3>Cruce de Comparables</h3>
-            <p>Relacionamos cada inmueble objetivo con anuncios limpios de su misma zona y estado para obtener referencias reales de mercado.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">03</div>
-            <h3>Entrega Estructurada</h3>
-            <p>Generamos fichas consolidadas en <span class="mono">outputs/</span> listas para revisión ejecutiva o conexión directa a tableros analíticos.</p>
+            <div style="font-size:11.5px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-muted); margin-bottom:18px;">
+              Equipamientos Cercanos y Acceso a Transporte
+            </div>
+
+            <div class="chart-bar-wrap">
+              <div class="chart-bar-head">
+                <strong>Buenos Aires / El Salvador</strong>
+                <span class="res-badge">Mejor acceso a Tranvía</span>
+              </div>
+              <div class="chart-track"><div class="chart-fill" style="width:94%;"></div></div>
+              <div style="font-size:12px; color:var(--color-muted); margin-top:4px;">Proximidad directa al Tranvía (Bicentenario / Pabellón EPM)</div>
+            </div>
+
+            <div class="chart-bar-wrap">
+              <div class="chart-bar-head">
+                <strong>Castellana / Laureles</strong>
+                <span class="res-badge">Alta densidad de servicios</span>
+              </div>
+              <div class="chart-track"><div class="chart-fill ink" style="width:86%;"></div></div>
+              <div style="font-size:12px; color:var(--color-muted); margin-top:4px;">Conexión a Metro (Estadio) y Metroplús · Salud y educación</div>
+            </div>
+
+            <div class="chart-bar-wrap">
+              <div class="chart-bar-head">
+                <strong>Ditaires / Itagüí</strong>
+                <span class="res-badge">Entorno residencial</span>
+              </div>
+              <div class="chart-track"><div class="chart-fill cream" style="width:36%;"></div></div>
+              <div style="font-size:12px; color:var(--color-muted); margin-top:4px;">Zona tranquila conectada al corredor Metro (Sabaneta)</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 8: CIERRE ==================== -->
-    <section class="slide theme-dark" data-title="Conclusión y Cierre" data-note="Cierra reforzando el valor de trabajar con disciplina de ingeniería de datos: cualquier persona del equipo puede reproducir, auditar y escalar este flujo sin empezar desde cero. ¡Gracias y abrimos a preguntas!">
+    <!-- ==================== SLIDE 9: CIERRE ==================== -->
+    <section class="slide theme-dark" data-title="Conclusión y Cierre" data-note="Cierre persuasivo conectado al inicio: pasamos del caos manual a una solución técnica desplegable, probada con evidencias y lista para escalar con POT y Power BI. Agradece al jurado y abre a preguntas.">
       <div class="slide-inner">
-        <span class="eyebrow">06 · Conclusión</span>
+        <span class="eyebrow">08 · Valor Entregado y Siguiente Paso</span>
         <h2 class="heading-display slide-title">
-          Base sólida para <span class="serif-italic text-cream">analizar y escalar</span>.
+          De la intuición a la <span class="serif-italic text-cream">ventaja competitiva</span>.
         </h2>
 
         <div class="grid-3">
           <div class="card-dark">
             <div class="step-num" style="color:var(--color-cream);">01</div>
-            <h3>Orden y Trazabilidad</h3>
-            <p>Cada carpeta cumple un rol único: nunca se mezclan datos crudos con resultados finales.</p>
+            <h3>Decisión con Evidencia</h3>
+            <p>Venture One evalúa cada activo con comparables limpios, brecha de arbitraje y entorno urbano medido.</p>
           </div>
           <div class="card-dark">
             <div class="step-num" style="color:var(--color-cream);">02</div>
-            <h3>Código Reutilizable</h3>
-            <p>Lo probado en notebooks pasa a módulos limpios en <span class="mono">src/</span> para repetir el proceso en segundos.</p>
+            <h3>Proceso Reproducible</h3>
+            <p>Arquitectura versionada en GitHub y automatizada en Python: repetible en segundos sin errores manuales.</p>
           </div>
           <div class="card-dark">
             <div class="step-num" style="color:var(--color-cream);">03</div>
-            <h3>Listo para Crecer</h3>
-            <p>La misma estructura permite conectar nuevas fuentes, capas POT oficiales y visualización en BI.</p>
+            <h3>Escalable a Producción</h3>
+            <p>Listo para integrar polígonos oficiales del POT, captura periódica y tableros ejecutivos en Power BI.</p>
           </div>
         </div>
 
-        <div style="margin-top:42px; padding-top:28px; border-top:1px solid rgba(255,255,255,0.14); display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;">
-          <p class="serif-italic" style="font-size:clamp(1.6rem, 3vw, 2.4rem); color:var(--color-cream-soft); max-width:740px; line-height:1.2;">
-            «Un buen análisis no empieza en el gráfico: empieza en un flujo de datos limpio y ordenado.»
+        <div style="margin-top:40px; padding-top:26px; border-top:1px solid rgba(255,255,255,0.14); display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;">
+          <p class="serif-italic" style="font-size:clamp(1.6rem, 3vw, 2.35rem); color:var(--color-cream-soft); max-width:740px; line-height:1.2;">
+            «La demanda ya existe. Con un flujo de datos ordenado, Venture One sabe exactamente qué activos transformar.»
           </p>
           <div style="text-align:right;">
             <div class="heading-display" style="font-size:32px; color:var(--color-cream);">¿PREGUNTAS?</div>
@@ -806,13 +1036,13 @@
   <nav class="nav-dock" aria-label="Navegación">
     <button class="nav-btn" id="prevBtn" aria-label="Anterior">&#8592;</button>
     <div class="nav-dots" id="navDots"></div>
-    <span class="nav-counter" id="navCounter">1 / 7</span>
+    <span class="nav-counter" id="navCounter">1 / 9</span>
     <button class="nav-btn" id="nextBtn" aria-label="Siguiente">&#8594;</button>
   </nav>
 
   <script>
     /* ==========================================================================
-       SLIDE 4: INTERACTIVE CLEANING EXAMPLES (CONCEPTUAL, NO SPECIFIC FIGURES)
+       SLIDE 5: INTERACTIVE CLEANING TRANSFORMATIONS
        ========================================================================== */
     const CLEAN_STEPS = {
       texto: {
@@ -823,15 +1053,15 @@
       },
       nulos: {
         beforeTitle: 'Campos Vacíos o con Símbolos',
-        beforeDesc: 'Columnas numéricas con caracteres inválidos (como guiones o signos de interrogación) y anuncios físicos sin identificador.',
+        beforeDesc: 'Columnas numéricas con caracteres inválidos ("?", "-") y avisos físicos de calle sin identificador.',
         afterTitle: 'Campos Tipados y Trazables',
-        afterDesc: 'Conversión segura a tipos numéricos según reglas de negocio y creación de identificadores únicos para avisos sin código.'
+        afterDesc: 'Conversión segura a tipos numéricos según reglas de negocio y generación de IDs únicos para avisos sin código.'
       },
       dups: {
         beforeTitle: 'Anuncios Repetidos',
-        beforeDesc: 'Un mismo inmueble publicado varias veces o proveniente de distintos portales que distorsiona los promedios.',
+        beforeDesc: 'Un mismo inmueble publicado varias veces o en distintos portales que distorsiona los promedios.',
         afterTitle: 'Registro Único por Inmueble',
-        afterDesc: 'Eliminación de duplicados exactos y validación de llaves para asegurar que cada inmueble cuente una sola vez.'
+        afterDesc: 'Eliminación de duplicados exactos y validación de llaves para asegurar que cada activo cuente una sola vez.'
       },
       metrica: {
         beforeTitle: 'Precios Totales Incomparables',
@@ -864,6 +1094,126 @@
     renderCleanStep('texto');
 
     /* ==========================================================================
+       SLIDE 6: BITÁCORA DE PRUEBAS, HALLAZGOS Y AJUSTES
+       ========================================================================== */
+    const BITACORA = {
+      iter1: {
+        prueba: 'Ejecución exploratoria sobre la muestra cruda de anuncios en Google Colab.',
+        hallazgo: 'Avisos físicos de calle y Facebook llegaban sin id_anuncio y parqueadero traía símbolos "?" y "-".',
+        ajuste: 'Creamos generación automática de IDs sintéticos, saneamiento numérico y empaquetamos todo en src/limpieza.py.',
+        evidencia: '01_limpieza_datos.ipynb · src/limpieza.py → data/processed/anuncios_limpios.csv'
+      },
+      iter2: {
+        prueba: 'Cruce de coordenadas de los inmuebles objetivo contra las capas GeoJSON de transporte y equipamientos.',
+        hallazgo: 'Algunos inmuebles no tenían dirección exacta y las capas urbanas mezclaban puntos y polígonos.',
+        ajuste: 'Incorporamos coordenadas OSM con bandera de precisión (cruce vs. barrio) y distancia Haversine estandarizada.',
+        evidencia: '02_enriquecimiento_geografico.ipynb · capas transporte.geojson y equipamientos.geojson'
+      },
+      iter3: {
+        prueba: 'Auditoría automatizada de integridad sobre el archivo procesado antes de generar resultados.',
+        hallazgo: 'Era necesario garantizar trazabilidad total (sin IDs nulos ni duplicados) antes de calcular comparables.',
+        ajuste: 'Construimos un notebook dedicado de control de calidad que valida cada regla antes de pasar a outputs/.',
+        evidencia: '03_verificacion_calidad.ipynb · 0 duplicados exactos y 100% métrica $/m² validada'
+      }
+    };
+
+    function renderBitacora(key) {
+      document.querySelectorAll('#bitacoraTabs .pill-tab').forEach(b => b.classList.toggle('active', b.dataset.b === key));
+      const b = BITACORA[key];
+      document.getElementById('bitacoraStage').innerHTML = `
+        <div class="bit-card">
+          <span class="bit-tag">01 · Prueba Realizada</span>
+          <h4>Validación</h4>
+          <p>${b.prueba}</p>
+        </div>
+        <div class="bit-card">
+          <span class="bit-tag">02 · Hallazgo</span>
+          <h4>Qué detectamos</h4>
+          <p>${b.hallazgo}</p>
+        </div>
+        <div class="bit-card">
+          <span class="bit-tag">03 · Ajuste Técnico</span>
+          <h4>Cómo mejoramos</h4>
+          <p>${b.ajuste}</p>
+        </div>
+        <div class="bit-card evidence">
+          <span class="bit-tag">04 · Evidencia en Bitácora</span>
+          <h4>Respaldo Real</h4>
+          <p class="mono" style="font-size:12.5px; color:#f3e29a; margin-top:10px;">${b.evidencia}</p>
+        </div>
+      `;
+    }
+    document.querySelectorAll('#bitacoraTabs .pill-tab').forEach(btn => {
+      btn.addEventListener('click', () => renderBitacora(btn.dataset.b));
+    });
+    renderBitacora('iter1');
+
+    /* ==========================================================================
+       SLIDE 7: INTERACTIVE RESULTS MARKET CHART
+       ========================================================================== */
+    function renderResultChart(mode) {
+      document.querySelectorAll('#resultChartTabs .pill-tab').forEach(b => b.classList.toggle('active', b.dataset.rmode === mode));
+      const box = document.getElementById('resultMarketChart');
+
+      if (mode === 'spread') {
+        const rows = [
+          { zone: 'Castellana / Laureles', low: 6.63, high: 7.26, tag: '+9.4% brecha' },
+          { zone: 'Ditaires / Itagüí', low: 5.65, high: 7.08, tag: '+25.3% brecha' },
+          { zone: 'Buenos Aires / El Salvador', low: 2.26, high: 4.72, tag: 'Mayor margen bruto' }
+        ];
+        box.innerHTML = `
+          <div style="font-size:11.5px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-muted); margin-bottom:20px;">
+            Sin Remodelar vs. Remodelado (Millones COP / m²)
+          </div>
+          ${rows.map(r => `
+            <div class="chart-bar-wrap">
+              <div class="chart-bar-head">
+                <strong>${r.zone}</strong>
+                <span class="res-badge">${r.tag}</span>
+              </div>
+              <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+                <span style="font-size:11.5px; color:var(--color-muted); width:96px;">Por remodelar</span>
+                <div class="chart-track" style="flex:1;"><div class="chart-fill" style="width:${(r.low / 8) * 100}%;"></div></div>
+                <span class="mono" style="font-size:12px; width:56px; text-align:right;">$${r.low.toFixed(2)}M</span>
+              </div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span style="font-size:11.5px; color:var(--color-ink); font-weight:600; width:96px;">Remodelado</span>
+                <div class="chart-track" style="flex:1;"><div class="chart-fill ink" style="width:${(r.high / 8) * 100}%;"></div></div>
+                <span class="mono" style="font-size:12px; font-weight:700; width:56px; text-align:right;">$${r.high.toFixed(2)}M</span>
+              </div>
+            </div>
+          `).join('')}
+        `;
+      } else {
+        const rows = [
+          { zone: 'Castellana / Laureles', val: 7.03, cls: 'ink' },
+          { zone: 'Ditaires / Itagüí', val: 6.68, cls: '' },
+          { zone: 'Buenos Aires / El Salvador', val: 3.96, cls: 'cream' }
+        ];
+        box.innerHTML = `
+          <div style="font-size:11.5px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-muted); margin-bottom:22px;">
+            Precio Promedio por Zona (Millones COP / m²)
+          </div>
+          ${rows.map(r => `
+            <div class="chart-bar-wrap" style="margin-bottom:22px;">
+              <div class="chart-bar-head">
+                <strong>${r.zone}</strong>
+                <strong class="mono">$${r.val.toFixed(2)}M / m²</strong>
+              </div>
+              <div class="chart-track" style="height:16px;">
+                <div class="chart-fill ${r.cls}" style="width:${(r.val / 8) * 100}%;"></div>
+              </div>
+            </div>
+          `).join('')}
+        `;
+      }
+    }
+    document.querySelectorAll('#resultChartTabs .pill-tab').forEach(btn => {
+      btn.addEventListener('click', () => renderResultChart(btn.dataset.rmode));
+    });
+    renderResultChart('spread');
+
+    /* ==========================================================================
        DECK NAVIGATION
        ========================================================================== */
     const slides = Array.from(document.querySelectorAll('.slide'));
@@ -885,11 +1235,16 @@
       navDots.appendChild(dot);
     });
 
-    function goTo(idx) {
+    function goTo(idx, dir = 'forward') {
       if (idx < 0 || idx >= slides.length) return;
       slides[current].classList.remove('active');
       navDots.children[current].classList.remove('active');
       current = idx;
+      const tabs = Array.from(slides[current].querySelectorAll('.pill-tab'));
+      if (tabs.length > 0) {
+        if (dir === 'backward') tabs[tabs.length - 1].click();
+        else tabs[0].click();
+      }
       slides[current].classList.add('active');
       navDots.children[current].classList.add('active');
       navCounter.textContent = `${current + 1} / ${slides.length}`;
@@ -899,8 +1254,32 @@
       notesText.textContent = slides[current].dataset.note || '';
     }
 
-    prevBtn.addEventListener('click', () => goTo(current - 1));
-    nextBtn.addEventListener('click', () => goTo(current + 1));
+    function stepForward() {
+      const tabs = Array.from(slides[current].querySelectorAll('.pill-tab'));
+      if (tabs.length > 0) {
+        const activeIdx = tabs.findIndex(t => t.classList.contains('active'));
+        if (activeIdx >= 0 && activeIdx < tabs.length - 1) {
+          tabs[activeIdx + 1].click();
+          return;
+        }
+      }
+      goTo(current + 1, 'forward');
+    }
+
+    function stepBackward() {
+      const tabs = Array.from(slides[current].querySelectorAll('.pill-tab'));
+      if (tabs.length > 0) {
+        const activeIdx = tabs.findIndex(t => t.classList.contains('active'));
+        if (activeIdx > 0) {
+          tabs[activeIdx - 1].click();
+          return;
+        }
+      }
+      goTo(current - 1, 'backward');
+    }
+
+    prevBtn.addEventListener('click', stepBackward);
+    nextBtn.addEventListener('click', stepForward);
 
     notesToggle.addEventListener('click', () => {
       notesDrawer.classList.toggle('open');
@@ -913,8 +1292,8 @@
     });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goTo(current + 1); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(current - 1); }
+      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); stepForward(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); stepBackward(); }
       else if (e.key === 'Home') { goTo(0); }
       else if (e.key === 'End') { goTo(slides.length - 1); }
       else if (e.key.toLowerCase() === 'n') { notesToggle.click(); }
